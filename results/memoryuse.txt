@@ -1,0 +1,5 @@
+
+[start] {'request_id': 'd3529b8f-9693-4175-938f-369011c72cc2', 'config': 'baseline-v1'}
+Ваша команда предпочитает инструкции для операционной системы **Linux**.
+[finish] {'request_id': 'd3529b8f-9693-4175-938f-369011c72cc2', 'state': 'completed'}
+

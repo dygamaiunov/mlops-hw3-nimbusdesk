@@ -1,0 +1,12 @@
+version: baseline-v1
+retrieval:
+  top_k: 6
+  candidate_k: 20
+  lexical_weight: 0.0
+agent:
+  max_steps: 6
+  max_tool_repeats: 2
+  max_history_messages: 12
+prompts:
+  planner: prompts/planner.txt
+  answer: prompts/answer.txt

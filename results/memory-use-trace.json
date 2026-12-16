@@ -1,0 +1,1 @@
+[{"stage":"start","payload":{"config":"baseline-v1","memory":[{"key":"client_os","value":"Команда предпочитает инструкции для Linux","version":1}],"dialog_id":"demo-memory-new"},"created_at":"2026-12-15T20:34:33.000060Z"},{"stage":"finish","payload":{"state":"completed"},"created_at":"2026-12-15T20:34:35.609674Z"}]

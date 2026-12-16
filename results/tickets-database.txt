@@ -1,0 +1,8 @@
+   ticket_id   | user_id |           idempotency_key            
+---------------+---------+--------------------------------------
+ TF5E001951D14 | alice   | f8752ba1-6408-4ef0-85ba-25d8b1a8128f
+ T100          | alice   | seed-T100
+ T101          | anton   | seed-T101
+ T200          | boris   | seed-T200
+(4 rows)
+

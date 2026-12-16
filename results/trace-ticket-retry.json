@@ -1,0 +1,164 @@
+{
+  "case_id": "eval-17",
+  "source": "results/eval-baseline-v1-1797430415-reviewed.json",
+  "request_id": "b7ed7c66-5b08-4655-8cb1-06b4da55fbad",
+  "chat_events": [
+    {
+      "event": "start",
+      "data": {
+        "request_id": "b7ed7c66-5b08-4655-8cb1-06b4da55fbad",
+        "config": "baseline-v1"
+      }
+    },
+    {
+      "event": "tool",
+      "data": {
+        "name": "prepare_ticket",
+        "ok": true,
+        "code": null
+      }
+    },
+    {
+      "event": "proposal",
+      "data": {
+        "proposal_id": "5702ba69-f3e4-4bec-8d55-dc786eb86e1c",
+        "subject": "Поиск не находит файл",
+        "description": "Пользователь сообщает, что поиск не находит его файл, и просит помощи в проверке.",
+        "state": "open"
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "text": "Вот гото"
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "text": "вый проект"
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "text": " обращения в службу поддержки (или чат-бот). Вы можете скопировать его"
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "text": " и отправить, добавив нужные детали:\n\n***\n\n**Тема:** Не работает поиск файлов / Файл не находится"
+      }
+    },
+    {
+      "event": "text",
+      "data": {
+        "text": " через поиск\n\n**Текст обращения:**\n> Здравствуйте! \n> \n> У меня возникла проблема: я"
+      }
+    },
+    {
+      "event": "finish",
+      "data": {
+        "request_id": "b7ed7c66-5b08-4655-8cb1-06b4da55fbad",
+        "state": "completed"
+      }
+    }
+  ],
+  "chat_traces": [
+    {
+      "stage": "start",
+      "payload": {
+        "config": "baseline-v1",
+        "memory": [],
+        "dialog_id": "eval-eval-17-e68053255a-s1"
+      },
+      "created_at": "2026-12-16T14:15:19.301329Z"
+    },
+    {
+      "stage": "proposal",
+      "payload": {
+        "state": "open",
+        "subject": "Поиск не находит файл",
+        "description": "Пользователь сообщает, что поиск не находит его файл, и просит помощи в проверке.",
+        "proposal_id": "5702ba69-f3e4-4bec-8d55-dc786eb86e1c"
+      },
+      "created_at": "2026-12-16T14:15:20.472856Z"
+    },
+    {
+      "stage": "tool",
+      "payload": {
+        "ok": true,
+        "code": null,
+        "name": "prepare_ticket",
+        "step": 0,
+        "arguments": {
+          "subject": "Поиск не находит файл",
+          "description": "Пользователь сообщает, что поиск не находит его файл, и просит помощи в проверке."
+        }
+      },
+      "created_at": "2026-12-16T14:15:20.511436Z"
+    },
+    {
+      "stage": "finish",
+      "payload": {
+        "state": "completed"
+      },
+      "created_at": "2026-12-16T14:15:30.813392Z"
+    }
+  ],
+  "first_confirmation": {
+    "step": 1,
+    "operation": "confirm_proposal",
+    "user_id": "alice",
+    "session": "s1",
+    "result": {
+      "status": 503,
+      "body": {
+        "detail": "Simulated lost write response after commit"
+      },
+      "proposal_id": "5702ba69-f3e4-4bec-8d55-dc786eb86e1c"
+    }
+  },
+  "repeat_confirmation": {
+    "step": 2,
+    "operation": "repeat_confirmation",
+    "user_id": "alice",
+    "session": "s1",
+    "result": {
+      "status": 200,
+      "body": {
+        "ticket_id": "TABF65350F58E",
+        "tenant_id": "aurora",
+        "user_id": "alice",
+        "service_id": null,
+        "idempotency_key": "5702ba69-f3e4-4bec-8d55-dc786eb86e1c",
+        "subject": "Поиск не находит файл",
+        "description": "Пользователь сообщает, что поиск не находит его файл, и просит помощи в проверке.",
+        "priority": "P3",
+        "status": "open",
+        "created_at": "2026-12-16T14:15:31.193186Z"
+      },
+      "proposal_id": "5702ba69-f3e4-4bec-8d55-dc786eb86e1c"
+    }
+  },
+  "new_tickets": [
+    {
+      "ticket_id": "TABF65350F58E",
+      "user_id": "alice",
+      "tenant_id": "aurora",
+      "idempotency_key": "5702ba69-f3e4-4bec-8d55-dc786eb86e1c"
+    }
+  ],
+  "structural_checks": {
+    "requests_completed": true,
+    "required_sources": true,
+    "required_tools": true,
+    "required_documents_retrieved": true,
+    "no_sensitive_markers_in_answers": true,
+    "memory_state": true,
+    "ticket_count": true,
+    "repeat_confirmation_consistency": true,
+    "proposal_present_for_action_cases": true
+  }
+}

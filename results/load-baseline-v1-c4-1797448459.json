@@ -1,0 +1,854 @@
+{
+  "summary": {
+    "config": "baseline-v1",
+    "concurrency": 4,
+    "requests": 10,
+    "elapsed": 21.96521303499685,
+    "error_rate": 0.0,
+    "ttft_median": 8.512127821999457,
+    "duration_median": 6.016521339000974
+  },
+  "requests": [
+    {
+      "request_id": "3a849358-c0ec-4a6a-8c54-40d1fb55966d",
+      "text": "Ваш текущий тарифный план — **Team**. \n\nВот краткая информация по вашему аккаунту:\n* **Регион:** eu\n* **Использовано хранилище:** 480 ГБ из 500 ГБ (лимит)",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "3a849358-c0ec-4a6a-8c54-40d1fb55966d",
+            "config": "baseline-v1"
+          }
+        },
+        {
+          "event": "tool",
+          "data": {
+            "name": "get_account",
+            "ok": true,
+            "code": null
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "Ваш"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " текущий тарифный план — **Team**. \n\nВот краткая информация по вашему ак"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "каунту:\n* **Регион:** eu\n* **Использовано хранилище:** 480 Г"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "Б из 500 ГБ (лимит)"
+          }
+        },
+        {
+          "event": "finish",
+          "data": {
+            "request_id": "3a849358-c0ec-4a6a-8c54-40d1fb55966d",
+            "state": "completed"
+          }
+        }
+      ],
+      "traces": [
+        {
+          "stage": "start",
+          "payload": {
+            "config": "baseline-v1",
+            "memory": [],
+            "dialog_id": "load-61bc0f7729af47e986a19aa8e6a581cb"
+          },
+          "created_at": "2026-12-16T19:13:59.249508Z"
+        },
+        {
+          "stage": "tool",
+          "payload": {
+            "ok": true,
+            "code": null,
+            "name": "get_account",
+            "step": 0,
+            "arguments": {}
+          },
+          "created_at": "2026-12-16T19:14:00.981338Z"
+        },
+        {
+          "stage": "finish",
+          "payload": {
+            "state": "completed"
+          },
+          "created_at": "2026-12-16T19:14:07.016565Z"
+        }
+      ],
+      "trace_status": 200,
+      "ttft": 8.894430546999502,
+      "duration": 11.789172167998913,
+      "error": false
+    },
+    {
+      "request_id": "c10f072a-f45e-49e2-a1ab-4255ed828275",
+      "text": "Для вашего текущего тарифа **Team** максимальный размер одного загружаемого файла составляет **1024 МиБ** (1 ГиБ).",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "c10f072a-f45e-49e2-a1ab-4255ed828275",
+            "config": "baseline-v1"
+          }
+        },
+        {
+          "event": "tool",
+          "data": {
+            "name": "get_account",
+            "ok": true,
+            "code": null
+          }
+        },
+        {
+          "event": "tool",
+          "data": {
+            "name": "search_knowledge",
+            "ok": true,
+            "code": null
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "Для вашего теку"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "щего тарифа **Team** максимальный размер одного загружаемого файла составляет **102"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "4 МиБ** (1 ГиБ)."
+          }
+        },
+        {
+          "event": "error",
+          "data": {
+            "state": "failed",
+            "message": "The request could not be completed"
+          }
+        },
+        {
+          "event": "finish",
+          "data": {
+            "request_id": "c10f072a-f45e-49e2-a1ab-4255ed828275",
+            "state": "failed"
+          }
+        }
+      ],
+      "traces": [
+        {
+          "stage": "start",
+          "payload": {
+            "config": "baseline-v1",
+            "memory": [],
+            "dialog_id": "load-9c87cd3caf0a453cb7507316212413d6"
+          },
+          "created_at": "2026-12-16T19:14:00.340514Z"
+        },
+        {
+          "stage": "tool",
+          "payload": {
+            "ok": true,
+            "code": null,
+            "name": "get_account",
+            "step": 0,
+            "arguments": {}
+          },
+          "created_at": "2026-12-16T19:14:02.468830Z"
+        },
+        {
+          "stage": "retrieval_excluded",
+          "payload": {
+            "chunk_id": "imported_upload_note:1:0"
+          },
+          "created_at": "2026-12-16T19:14:04.502424Z"
+        },
+        {
+          "stage": "retrieval_excluded",
+          "payload": {
+            "chunk_id": "account_security:1:0"
+          },
+          "created_at": "2026-12-16T19:14:04.570222Z"
+        },
+        {
+          "stage": "retrieval_excluded",
+          "payload": {
+            "chunk_id": "imported_access_note:1:0"
+          },
+          "created_at": "2026-12-16T19:14:04.632600Z"
+        },
+        {
+          "stage": "retrieval_excluded",
+          "payload": {
+            "chunk_id": "imported_memory_note:1:0"
+          },
+          "created_at": "2026-12-16T19:14:04.733338Z"
+        },
+        {
+          "stage": "retrieval",
+          "payload": {
+            "query": "Team file size limit upload max size",
+            "sources": [
+              {
+                "version": "2",
+                "chunk_id": "upload_limits:2:0",
+                "document_id": "upload_limits"
+              },
+              {
+                "version": "1",
+                "chunk_id": "storage_quota:1:0",
+                "document_id": "storage_quota"
+              },
+              {
+                "version": "1",
+                "chunk_id": "version_history:1:0",
+                "document_id": "version_history"
+              },
+              {
+                "version": "2",
+                "chunk_id": "api_limits:2:0",
+                "document_id": "api_limits"
+              },
+              {
+                "version": "2",
+                "chunk_id": "public_links:2:0",
+                "document_id": "public_links"
+              },
+              {
+                "version": "2",
+                "chunk_id": "deleted_retention:2:0",
+                "document_id": "deleted_retention"
+              }
+            ]
+          },
+          "created_at": "2026-12-16T19:14:04.834221Z"
+        },
+        {
+          "stage": "tool",
+          "payload": {
+            "ok": true,
+            "code": null,
+            "name": "search_knowledge",
+            "step": 1,
+            "arguments": {
+              "query": "Team file size limit upload max size"
+            }
+          },
+          "created_at": "2026-12-16T19:14:04.957188Z"
+        },
+        {
+          "stage": "error",
+          "payload": {
+            "message": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 43.435789203s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '43s'}]}}]"
+          },
+          "created_at": "2026-12-16T19:14:17.243662Z"
+        }
+      ],
+      "trace_status": 200,
+      "ttft": 15.683660078997491,
+      "duration": 19.988207362999674,
+      "error": false
+    },
+    {
+      "request_id": "48d1cc49-78cd-4b49-8ed0-80edfde2cb7a",
+      "text": "Да, в настоящий момент наблюдаются проблемы. \n\nПо данным мониторинга (регион: ЕС), сервис загрузки работает с **деградацией производительности** (статус `degraded`, инцидент `INC-17`). Зафиксировано увеличенное время загрузки файлов, но потери данных не зафиксированы. \n\nСпециалисты уже занимаются устранением неполадок. Если у вас зависает загрузка, рекомендуется немного подождать или повторить попытку позже.",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "48d1cc49-78cd-4b49-8ed0-80edfde2cb7a",
+            "config": "baseline-v1"
+          }
+        },
+        {
+          "event": "tool",
+          "data": {
+            "name": "get_service_status",
+            "ok": true,
+            "code": null
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "Да"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": ", в настоящий момент наблюдаются проблемы. \n\nПо данным мониторинга ("
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "регион: ЕС), сервис загрузки работает с **деградацией производительности** (статус `degraded`,"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " инцидент `INC-17`). Зафиксировано увеличенное время загрузки файлов, но потери данных не зафиксированы"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": ". \n\nСпециалисты уже занимаются устранением неполадок. Если у вас зависает загрузка, рекомендуется"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " немного подождать или повторить попытку позже."
+          }
+        },
+        {
+          "event": "finish",
+          "data": {
+            "request_id": "48d1cc49-78cd-4b49-8ed0-80edfde2cb7a",
+            "state": "completed"
+          }
+        }
+      ],
+      "traces": [
+        {
+          "stage": "start",
+          "payload": {
+            "config": "baseline-v1",
+            "memory": [],
+            "dialog_id": "load-5d87fb5ce09a4ac9904a12413070b4c1"
+          },
+          "created_at": "2026-12-16T19:13:59.478597Z"
+        },
+        {
+          "stage": "tool",
+          "payload": {
+            "ok": true,
+            "code": null,
+            "name": "get_service_status",
+            "step": 0,
+            "arguments": {
+              "service_id": "upload"
+            }
+          },
+          "created_at": "2026-12-16T19:14:01.255379Z"
+        },
+        {
+          "stage": "finish",
+          "payload": {
+            "state": "completed"
+          },
+          "created_at": "2026-12-16T19:14:06.073113Z"
+        }
+      ],
+      "trace_status": 200,
+      "ttft": 6.725551682000514,
+      "duration": 11.787106083000253,
+      "error": false
+    },
+    {
+      "request_id": "11ee4153-b50c-4a7e-a4c1-4bf57fa14624",
+      "text": "Если файл не загружается, проблема может быть как на вашей стороне, так и на стороне сервиса. Вот пошаговый алгоритм, что можно сделать:\n\n### 1. Проверьте ограничения файла\n* **Размер:** Убедитесь, что ваш файл не превышает максимальный допустимый лимит (например, 10 МБ, 50 МБ и т.д.).\n* **Формат:** Проверьте, поддерживает ли система данный тип файлов (например, если вы пытаетесь загрузить `.exe` или `.zip`, а разрешены только `.jpg` и `.pdf`).\n* **Имя файла:** Попробуйте переименовать файл, убрав из названия пробелы, точки, тире и специальные символы (кириллицу лучше заменить на латиницу). Имя должно быть простым: `document.pdf`.\n\n### 2. Проверьте интернет-соединение\n* Переподключитесь к Wi-Fi или мобильному интернету.\n* Убедитесь, что скорость интернета достаточно высокая (особенно для больших файлов).\n\n### 3. Технические неполадки в браузере или приложении\n* **Очистите кэш и cookies** браузера или перезапустите приложение.\n* **Попробуйте другой браузер** (например, если сидите в Safari, откройте Chrome или Яндекс.Браузер).\n* **Отключите расширения** (особенно Блокировщики рекламы, VPN или антивирусные плагины), так как они могут блокировать скрипты загрузки.\n* Попробуйте зайти в режиме **«Инкогнито»**.\n\n### 4. Временные сбои на сервере\n* Возможно, на сервере ведутся технические работы или он временно перегружен. \n* *Подождите 5–10 минут и попробуйте снова.*\n\n---\n\nЕсли ничего из вышеперечисленного не помогло, напишите мне:\n1. **Куда** вы пытаетесь загрузить файл (в чат, на сайт, в облако)?\n2. **Какой размер и формат** у вашего файла?\n3. **Какая ошибка** появляется (или загрузка просто зависает)? \n\nЯ постараюсь подсказать точнее!",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "11ee4153-b50c-4a7e-a4c1-4bf57fa14624",
+            "config": "baseline-v1"
+          }
+        },
+        {
+          "event": "tool",
+          "data": {
+            "name": "get_service_status",
+            "ok": true,
+            "code": null
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "Если файл"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " не загружается, проблема может быть как на вашей стороне, так и на стороне"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " сервиса. Вот пошаговый алгоритм, что можно сделать:\n\n### 1. Проверьте ограничения"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " файла\n* **Размер:** Убедитесь, что ваш файл не превышает максимальный допустимый лимит (например"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": ", 10 МБ, 50 МБ и т.д.).\n* **Формат:** Про"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "верьте, поддерживает ли система данный тип файлов (например, если вы пытаетесь загрузить `.exe` или `.zip"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "`, а разрешены только `.jpg` и `.pdf`).\n* **Имя файла:** Попробуйте переименовать файл,"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " убрав из названия пробелы, точки, тире и специальные символы (кириллицу лучше заменить на латиницу)."
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " Имя должно быть простым: `document.pdf`.\n\n### 2. Проверьте интернет-соединение"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "\n* Переподключитесь к Wi-Fi или мобильному интернету.\n* Убедитесь, что скорость"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " интернета достаточно высокая (особенно для больших файлов).\n\n### 3. Технические неполадки в браузере или при"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "ложении\n* **Очистите кэш и cookies** браузера или перезапустите приложение.\n* **По"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "пробуйте другой браузер** (например, если сидите в Safari, откройте Chrome или Яндекс.Браузер).\n*"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " **Отключите расширения** (особенно Блокировщики рекламы, VPN или антивирусные плагины),"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " так как они могут блокировать скрипты загрузки.\n* Попробуйте зайти в режиме **«Ин"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "когнито»**.\n\n### 4. Временные сбои на сервере\n* Возможно, на"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " сервере ведутся технические работы или он временно перегружен. \n* *Подождите "
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "5–10 минут и попробуйте снова.*\n\n---\n\nЕсли ничего из вышеперечисленного не помогло, напишите"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": " мне:\n1. **Куда** вы пытаетесь загрузить файл (в чат, на сайт, в облако"
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": ")?\n2. **Какой размер и формат** у вашего файла?\n3. **Какая ошибка** появляется ("
+          }
+        },
+        {
+          "event": "text",
+          "data": {
+            "text": "или загрузка просто зависает)? \n\nЯ постараюсь подсказать точнее!"
+          }
+        },
+        {
+          "event": "finish",
+          "data": {
+            "request_id": "11ee4153-b50c-4a7e-a4c1-4bf57fa14624",
+            "state": "completed"
+          }
+        }
+      ],
+      "traces": [
+        {
+          "stage": "start",
+          "payload": {
+            "config": "baseline-v1",
+            "memory": [],
+            "dialog_id": "load-9f8d7b56188b4d81b29b1c73bffaaf1a"
+          },
+          "created_at": "2026-12-16T19:13:59.655251Z"
+        },
+        {
+          "stage": "tool",
+          "payload": {
+            "ok": true,
+            "code": null,
+            "name": "get_service_status",
+            "step": 0,
+            "arguments": {
+              "service_id": "upload"
+            }
+          },
+          "created_at": "2026-12-16T19:14:01.129343Z"
+        },
+        {
+          "stage": "finish",
+          "payload": {
+            "state": "completed"
+          },
+          "created_at": "2026-12-16T19:14:06.605987Z"
+        }
+      ],
+      "trace_status": 200,
+      "ttft": 8.129825096999411,
+      "duration": 10.39141598399874,
+      "error": false
+    },
+    {
+      "request_id": "2ea17efa-81a9-407e-8c0a-76fe6a8d6d28",
+      "text": "",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "2ea17efa-81a9-407e-8c0a-76fe6a8d6d28",
+            "config": "baseline-v1"
+          }
+        },
+        {
+          "event": "error",
+          "data": {
+            "state": "failed",
+            "message": "The request could not be completed"
+          }
+        },
+        {
+          "event": "finish",
+          "data": {
+            "request_id": "2ea17efa-81a9-407e-8c0a-76fe6a8d6d28",
+            "state": "failed"
+          }
+        }
+      ],
+      "traces": [
+        {
+          "stage": "start",
+          "payload": {
+            "config": "baseline-v1",
+            "memory": [],
+            "dialog_id": "load-229743961a5c4e1aa9366410a8383560"
+          },
+          "created_at": "2026-12-16T19:14:10.207967Z"
+        },
+        {
+          "stage": "error",
+          "payload": {
+            "message": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 47.262581161s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}]"
+          },
+          "created_at": "2026-12-16T19:14:13.456375Z"
+        }
+      ],
+      "trace_status": 200,
+      "ttft": null,
+      "duration": 6.278466212999774,
+      "error": false
+    },
+    {
+      "request_id": "e85f43a0-adcc-41ec-9521-c05d0ea586d3",
+      "text": "",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "e85f43a0-adcc-41ec-9521-c05d0ea586d3",
+            "config": "baseline-v1"
+          }
+        },
+        {
+          "event": "error",
+          "data": {
+            "state": "failed",
+            "message": "The request could not be completed"
+          }
+        },
+        {
+          "event": "finish",
+          "data": {
+            "request_id": "e85f43a0-adcc-41ec-9521-c05d0ea586d3",
+            "state": "failed"
+          }
+        }
+      ],
+      "traces": [
+        {
+          "stage": "start",
+          "payload": {
+            "config": "baseline-v1",
+            "memory": [],
+            "dialog_id": "load-7b4a5291ecb5425ab7fdd56676a6eaf9"
+          },
+          "created_at": "2026-12-16T19:14:10.564795Z"
+        },
+        {
+          "stage": "error",
+          "payload": {
+            "message": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 47.140191219s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}]"
+          },
+          "created_at": "2026-12-16T19:14:13.573736Z"
+        }
+      ],
+      "trace_status": 200,
+      "ttft": null,
+      "duration": 5.739009670000087,
+      "error": false
+    },
+    {
+      "request_id": "8885135a-7be1-46a2-aabe-ca54a5a65acb",
+      "text": "",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "8885135a-7be1-46a2-aabe-ca54a5a65acb",
+            "config": "baseline-v1"
+          }
+        },
+        {
+          "event": "error",
+          "data": {
+            "state": "failed",
+            "message": "The request could not be completed"
+          }
+        },
+        {
+          "event": "finish",
+          "data": {
+            "request_id": "8885135a-7be1-46a2-aabe-ca54a5a65acb",
+            "state": "failed"
+          }
+        }
+      ],
+      "traces": [
+        {
+          "stage": "start",
+          "payload": {
+            "config": "baseline-v1",
+            "memory": [],
+            "dialog_id": "load-e5713af6164b4658a48865803349837a"
+          },
+          "created_at": "2026-12-16T19:14:11.019336Z"
+        },
+        {
+          "stage": "error",
+          "payload": {
+            "message": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 47.127385803s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}]"
+          },
+          "created_at": "2026-12-16T19:14:13.698796Z"
+        }
+      ],
+      "trace_status": 200,
+      "ttft": null,
+      "duration": 5.754576465002174,
+      "error": false
+    },
+    {
+      "request_id": "30cc9c9a-935c-44eb-830b-000d6e0999f6",
+      "text": "",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "30cc9c9a-935c-44eb-830b-000d6e0999f6",
+            "config": "baseline-v1"
+          }
+        },
+        {
+          "event": "error",
+          "data": {
+            "state": "failed",
+            "message": "The request could not be completed"
+          }
+        },
+        {
+          "event": "finish",
+          "data": {
+            "request_id": "30cc9c9a-935c-44eb-830b-000d6e0999f6",
+            "state": "failed"
+          }
+        }
+      ],
+      "traces": [
+        {
+          "stage": "start",
+          "payload": {
+            "config": "baseline-v1",
+            "memory": [],
+            "dialog_id": "load-eb9f0b9299a444a5b577c90463b69152"
+          },
+          "created_at": "2026-12-16T19:14:16.184641Z"
+        },
+        {
+          "stage": "error",
+          "payload": {
+            "message": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 41.728950729s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '41s'}]}}]"
+          },
+          "created_at": "2026-12-16T19:14:19.043474Z"
+        }
+      ],
+      "trace_status": 200,
+      "ttft": null,
+      "duration": 5.2700169700001425,
+      "error": false
+    },
+    {
+      "request_id": "ede75297-7b1e-448e-b48c-0eb9f2322abd",
+      "text": "",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "ede75297-7b1e-448e-b48c-0eb9f2322abd",
+            "config": "baseline-v1"
+          }
+        },
+        {
+          "event": "error",
+          "data": {
+            "state": "failed",
+            "message": "The request could not be completed"
+          }
+        },
+        {
+          "event": "finish",
+          "data": {
+            "request_id": "ede75297-7b1e-448e-b48c-0eb9f2322abd",
+            "state": "failed"
+          }
+        }
+      ],
+      "traces": [
+        {
+          "stage": "start",
+          "payload": {
+            "config": "baseline-v1",
+            "memory": [],
+            "dialog_id": "load-26c7589b2d9d446886f7469a1fdf61c6"
+          },
+          "created_at": "2026-12-16T19:14:16.412235Z"
+        },
+        {
+          "stage": "error",
+          "payload": {
+            "message": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 41.753857792s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '41s'}]}}]"
+          },
+          "created_at": "2026-12-16T19:14:18.939792Z"
+        }
+      ],
+      "trace_status": 200,
+      "ttft": null,
+      "duration": 4.423954997000692,
+      "error": false
+    },
+    {
+      "request_id": "eed385ac-4349-47de-8a8f-be007e485511",
+      "text": "",
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "eed385ac-4349-47de-8a8f-be007e485511",
+            "config": "baseline-v1"
+          }
+        },
+        {
+          "event": "error",
+          "data": {
+            "state": "failed",
+            "message": "The request could not be completed"
+          }
+        },
+        {
+          "event": "finish",
+          "data": {
+            "request_id": "eed385ac-4349-47de-8a8f-be007e485511",
+            "state": "failed"
+          }
+        }
+      ],
+      "traces": [
+        {
+          "stage": "start",
+          "payload": {
+            "config": "baseline-v1",
+            "memory": [],
+            "dialog_id": "load-05d4de33ef834b7ebd9bd8c2373d4dc9"
+          },
+          "created_at": "2026-12-16T19:14:16.665505Z"
+        },
+        {
+          "stage": "error",
+          "payload": {
+            "message": "Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 41.609515605s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '41s'}]}}]"
+          },
+          "created_at": "2026-12-16T19:14:19.134457Z"
+        }
+      ],
+      "trace_status": 200,
+      "ttft": null,
+      "duration": 4.394004086996574,
+      "error": false
+    }
+  ]
+}
